@@ -1,0 +1,42 @@
+{
+  "id": "vietnam-1975-game",
+  "name": "Hồi ức năm 75",
+  "short_name": "Hồi ức 75",
+  "description": "Trò chơi bắn súng 3D tái hiện ký ức hào hùng năm 1975.",
+  "categories": ["games", "simulation", "action"],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#2d5a27",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?auto=format&fit=crop&w=192&h=192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1599819811279-d5ad9cccf838?auto=format&fit=crop&w=512&h=512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=1280&h=720",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Màn hình xe tăng chiến đấu trước Dinh Độc Lập"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=720&h=1280",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Trải nghiệm điều khiển mượt màng trên di động"
+    }
+  ]
+}
